@@ -1,0 +1,5 @@
+[build]
+  # Install dependencies when they are missing (node_modules is no longer committed),
+  # then run the project's build script.
+  command = "([ -x node_modules/.bin/tsc ] || npm ci --include=dev) && npm run build"
+  publish = "dist"
