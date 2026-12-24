@@ -68,7 +68,7 @@ The project is deployed on Vercel.
 Computer Science Engineering Student | Frontend Developer
 
 - GitHub: [@Nishant326](https://github.com/Nishant326)
-- LinkedIn: [Connect with me](https://www.linkedin.com/)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/nishant-rawani/)
 
 ## 🏆 Hackathon Project
 
